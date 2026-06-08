@@ -1,0 +1,8 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "BA1ndFkyfOi3_Xw8D-CXN"
+uri = "file://artifacts/la-hache/assets/images/icon.png"
+type = "image"
+title = "la hache polo club icon"
